@@ -1,0 +1,56 @@
+\documentclass{vde}
+\usepackage[english]{babel}
+\usepackage{lipsum}
+\usepackage{tabularray}
+
+\title{Title of VDE Paper}
+\author{Author}
+\affiliation{Institute}
+\email{email}
+
+\begin{abstract}
+\lipsum[1]
+\end{abstract}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+\lipsum[2]
+\subsection{Sub Section}
+\lipsum[3]
+\subsection{Tables}
+\lipsum[4]
+\begin{table}
+    \begin{tblr}
+        {colspec={XXX}, row{1}={font=\bfseries}}
+        \hline
+        Header1 & Header2 & Header3 \\
+        \hline
+        Cell1 & Cell2 & Cell3 \\
+        Cell4 & Cell5 & Cell6 \\
+        \hline
+    \end{tblr}
+    \caption{Caption}
+    \label{tab:label}
+\end{table}
+\lipsum[5]
+\subsubsection{Sub Sub Section}
+\lipsum[5-6]
+\section{Images}
+\lipsum[7]
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{example-image}
+    \caption{Example Image}
+    \label{fig:example}
+\end{figure}
+\lipsum[8]
+\section{References}
+This is an interesting paper~\cite{henpat_19}.
+\lipsum[9]
+
+\bibliographystyle{ieeetr}
+\bibliography{library}
+
+\end{document}
