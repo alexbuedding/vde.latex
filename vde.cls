@@ -1,5 +1,5 @@
 % 2025 Prof. Dr. Matthias Jung, VDE Bayern
-\ProvidesClass{vde}[2025/09/24 VDE klasse basierend auf scrartcl]
+\ProvidesClass{vde}[2025/09/24 VDE Klasse basierend auf scrartcl]
 
 % Pass Options to scrartcl and process them
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{scrartcl}}
@@ -10,7 +10,8 @@
     paper=a4,
     fontsize=10pt,
     titlepage=false,
-    twocolumn
+    twocolumn,
+    captions=tableabove
 ]{scrartcl}
 
 % Packages:
@@ -67,6 +68,10 @@
 }%
 \def\ps@plain{\ps@empty}
 \makeatother
+
+% Captions:
+\setkomafont{captionlabel}{\bfseries}
+\setcapindent{0pt}
 
 \KOMAoptions{plainfootsepline=false,plainheadsepline=false}
 \AtBeginDocument{\thispagestyle{empty}\pagestyle{empty}}
