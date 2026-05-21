@@ -11,6 +11,7 @@
     fontsize=10pt,
     titlepage=false,
     twocolumn,
+    parskip=false,
     captions=tableabove
 ]{scrartcl}
 
@@ -68,6 +69,17 @@
 }%
 \def\ps@plain{\ps@empty}
 \makeatother
+
+% Spacing:
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\intextsep}{1em}
+\setlength{\textfloatsep}{1em}
+\setlength{\floatsep}{1em}
+\setlength{\abovedisplayskip}{1em}
+\setlength{\belowdisplayskip}{1em}
+\setlength{\abovedisplayshortskip}{1em}
+\setlength{\belowdisplayshortskip}{1em}
 
 % Captions:
 \setkomafont{captionlabel}{\bfseries}
