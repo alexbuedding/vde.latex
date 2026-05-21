@@ -71,8 +71,8 @@
 \makeatother
 
 % Spacing:
-\setlength{\parskip}{0pt}
-\setlength{\parindent}{0pt}
+\setlength{\parskip}{0em}
+\setlength{\parindent}{0em}
 \setlength{\intextsep}{1em}
 \setlength{\textfloatsep}{1em}
 \setlength{\floatsep}{1em}
@@ -83,7 +83,7 @@
 
 % Captions:
 \setkomafont{captionlabel}{\bfseries}
-\setcapindent{0pt}
+\setcapindent{0em}
 
 \KOMAoptions{plainfootsepline=false,plainheadsepline=false}
 \AtBeginDocument{\thispagestyle{empty}\pagestyle{empty}}
