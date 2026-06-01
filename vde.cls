@@ -77,6 +77,7 @@
 \makeatother
 
 % Spacing:
+\frenchspacing
 \setlength{\parskip}{0em}
 \setlength{\parindent}{0em}
 \setlength{\intextsep}{1em}
