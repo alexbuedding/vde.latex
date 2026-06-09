@@ -85,8 +85,20 @@
 \setlength{\floatsep}{1em}
 \setlength{\abovedisplayskip}{1em}
 \setlength{\belowdisplayskip}{1em}
-\setlength{\abovedisplayshortskip}{1em}
+\setlength{\abovedisplayshortskip}{0em}
 \setlength{\belowdisplayshortskip}{1em}
+\RedeclareSectionCommand[
+    beforeskip=2em,
+    afterskip=0.75em
+]{section}
+\RedeclareSectionCommand[
+    beforeskip=1.5em,
+    afterskip=0.5em
+]{subsection}
+\RedeclareSectionCommand[
+    beforeskip=1.5em,
+    afterskip=0.5em
+]{subsubsection}
 \RedeclareSectionCommand[
     beforeskip=1em,
     afterskip=-0.5em
